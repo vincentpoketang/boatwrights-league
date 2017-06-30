@@ -767,8 +767,8 @@ article.js-comment img {
         width: 40%;
     }
 
-    .path-boatwrights .views-field span.tablesaw-cell-content {
-        float: right;
+    .views-field span.tablesaw-cell-content {
+        float: none;
     }
     /*===== nav bar width fixed ======*/
     div#navbar-collapse {
@@ -788,5 +788,11 @@ article.js-comment img {
 
     .navbar-default .navbar-nav > li > a {
         padding: 4px;
+    }
+}
+
+@media (max-width: 665px){
+	.path-boatwrights .views-field span.tablesaw-cell-content {
+        float: right;
     }
 }
