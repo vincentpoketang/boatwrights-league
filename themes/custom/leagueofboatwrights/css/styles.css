@@ -259,7 +259,7 @@ section#block-boatwrights, section#block-academy-summary, section#block-chandler
 .field.field--name-field-chandlery-icon-image.field--type-image.field--label-visually_hidden{
   display: inline-block;
   width: 100px;
-  margin: 5% 5.4%;
+  margin: 30px 5.4%;
 }
 
 
@@ -784,10 +784,11 @@ article.js-comment img {
 @media (max-width: 1000px) and (min-width: 768px) {
     div#navbar-collapse {
         font-size: 13px;
+        padding: 0;
     }
 
     .navbar-default .navbar-nav > li > a {
-        padding: 4px;
+        padding: 6px;
     }
 }
 
